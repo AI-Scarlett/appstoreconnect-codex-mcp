@@ -1,0 +1,21 @@
+{
+  "name": "@asc/asc-mcp-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/index.ts",
+    "lint": "tsc -p tsconfig.json --noEmit",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "@asc/asc-core": "workspace:*",
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "pino": "^9.7.0",
+    "zod": "^3.25.56"
+  }
+}
